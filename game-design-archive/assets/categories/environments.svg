@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b3455"/><stop offset=".55" stop-color="#101c34"/><stop offset="1" stop-color="#080f20"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="1"><stop stop-color="#d5e4ec"/><stop offset=".35" stop-color="#718ba0"/><stop offset=".7" stop-color="#293e59"/><stop offset="1" stop-color="#101b2c"/></linearGradient>
+<linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#b5faff"/><stop offset=".5" stop-color="#25bfe8"/><stop offset="1" stop-color="#12618f"/></linearGradient>
+<linearGradient id="lime" x2="1" y2="1"><stop stop-color="#d9ff83"/><stop offset="1" stop-color="#66d94d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1aa9d9" stop-opacity=".42"/><stop offset="1" stop-color="#1aa9d9" stop-opacity="0"/></radialGradient>
+<filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs><rect width="960" height="540" fill="url(#bg)"/><ellipse cx="490" cy="500" rx="440" ry="100" fill="url(#glow)"/>
+<g opacity=".18" stroke="#7edcf4" stroke-width="2"><path d="M0 90H960M0 450H960M90 0V540M870 0V540"/><path d="M0 160H960M0 380H960" stroke-dasharray="5 16"/></g>
+<path d="M0 0H960V14H0Z" fill="#42c8ee" opacity=".22"/><path d="M0 526H960V540H0Z" fill="#7ce95a" opacity=".5"/>
+<circle cx="760" cy="110" r="70" fill="#f3c7a2" opacity=".85"/><path d="M0 360l170-200 110 125 130-190 155 200 130-155 265 230v170H0z" fill="#273e5d"/><path d="M0 410l190-150 110 100 170-160 165 150 140-115 185 145v160H0z" fill="#182d48"/><path d="M0 455q180-60 350 0t330 0 280 0v85H0z" fill="#10283b"/><path d="M360 420V270a120 120 0 0 1 240 0v150" fill="none" stroke="#a8c6d3" stroke-width="30"/><path d="M360 420V270a120 120 0 0 1 240 0v150" fill="none" stroke="url(#cyan)" stroke-width="9"/><path d="M410 420q70-90 140 0" fill="none" stroke="#7ce95a" stroke-width="6"/><path d="M180 390l40 100M760 380l-40 120M830 350l-20 110" stroke="#5fdcf1" stroke-width="7" opacity=".7"/><path d="M0 490q200-45 390 0t570 0" fill="none" stroke="#7ce95a" stroke-width="4" opacity=".7"/>
+<g opacity=".7" fill="#8ceaf0"><circle cx="70" cy="70" r="3"/><circle cx="890" cy="95" r="2"/><circle cx="820" cy="420" r="2"/><circle cx="145" cy="420" r="2"/></g>
+<path d="M24 24h54M24 24v54M936 24h-54M936 24v54M24 516h54M24 516v-54M936 516h-54M936 516v-54" fill="none" stroke="#75e8f4" stroke-width="3" opacity=".65"/></svg>
