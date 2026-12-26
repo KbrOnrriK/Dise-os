@@ -6,3 +6,23 @@
 
 /* Category presentation thumbnails */
 .category-art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease;filter:saturate(.88) contrast(1.05)}.category-card:hover .category-art img{transform:scale(1.07)}.category-art:before{z-index:1;pointer-events:none;background:linear-gradient(180deg,#07102012,#07102055)}.category-art:after{z-index:2;pointer-events:none}
+
+/* Refined category showcase: cinematic, consistent and responsive */
+.category-showcase{padding-top:38px}
+.category-grid{gap:16px}
+.category-card{border:1px solid #293b60;border-radius:12px;background:linear-gradient(155deg,#172342 0%,#101a32 100%);box-shadow:0 10px 28px #02081755;isolation:isolate}
+.category-card:hover{transform:translateY(-5px);border-color:#69dff0;box-shadow:0 16px 34px #02081799,0 0 0 1px #69dff033}
+.category-art{height:150px;overflow:hidden;background:#101b31}
+.category-art img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88) contrast(1.08) brightness(.88);transform:scale(1.015);transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .4s ease}
+.category-card:hover .category-art img{transform:scale(1.075);filter:saturate(1.08) contrast(1.08) brightness(1)}
+.category-art:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#07102008 25%,#07102015 48%,#071020b8 100%)}
+.category-art:after{content:"";position:absolute;inset:auto 12px 12px auto;width:28px;height:28px;border:1px solid #8ceaf077;border-radius:8px;z-index:2;pointer-events:none;transform:rotate(45deg);background:#07102035}
+.category-copy{position:relative;padding:14px 42px 15px 14px;min-height:68px}
+.category-copy b{font:600 14px 'Space Grotesk';letter-spacing:.1px}
+.category-copy small{font-size:10px;line-height:1.55;color:#aab8d0}
+.category-arrow{right:15px;bottom:22px;color:#8ceaf0;font-size:17px;transition:transform .25s ease}
+.category-card:hover .category-arrow{transform:translate(3px,-3px)}
+.category-card:focus-visible{outline:2px solid #8ceaf0;outline-offset:3px}
+.category-lead{font-size:12px;line-height:1.6}
+@media(max-width:1050px){.category-grid{gap:13px}.category-art{height:135px}}
+@media(max-width:720px){.category-grid{gap:10px}.category-art{height:112px}.category-copy{padding:11px 34px 12px 11px;min-height:66px}.category-copy b{font-size:12px}.category-copy small{font-size:9px}.category-arrow{right:10px;bottom:18px}}
