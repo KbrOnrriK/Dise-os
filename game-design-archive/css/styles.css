@@ -26,3 +26,13 @@
 .category-lead{font-size:12px;line-height:1.6}
 @media(max-width:1050px){.category-grid{gap:13px}.category-art{height:135px}}
 @media(max-width:720px){.category-grid{gap:10px}.category-art{height:112px}.category-copy{padding:11px 34px 12px 11px;min-height:66px}.category-copy b{font-size:12px}.category-copy small{font-size:9px}.category-arrow{right:10px;bottom:18px}}
+
+
+/* Official category showcase layout */
+.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.category-card{cursor:pointer;min-width:0}
+.category-art{height:clamp(112px,13vw,158px)}
+.category-card[data-cat="props"]{grid-column:1/-1}
+.category-card[data-cat="props"] .category-art{height:clamp(92px,10vw,124px)}
+.category-card[data-cat="props"] .category-art img{object-position:center 55%}
+@media(max-width:720px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-card[data-cat="props"]{grid-column:1/-1}.category-art{height:108px}.category-card[data-cat="props"] .category-art{height:100px}}
