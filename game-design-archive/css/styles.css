@@ -36,3 +36,16 @@
 .category-card[data-cat="props"] .category-art{height:clamp(92px,10vw,124px)}
 .category-card[data-cat="props"] .category-art img{object-position:center 55%}
 @media(max-width:720px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-card[data-cat="props"]{grid-column:1/-1}.category-art{height:108px}.category-card[data-cat="props"] .category-art{height:100px}}
+
+
+/* User-provided category artwork: 3x3 optimized contact sheet */
+.category-art{background-image:url("../assets/category-thumbnails.svg")!important;background-size:300% 300%!important;background-repeat:no-repeat!important}
+.category-art img{display:none!important}
+.category-art:before,.category-art:after{display:none!important}
+.art-materials{background-position:0 0!important}
+.art-buildings{background-position:50% 0!important}
+.art-vehicles{background-position:100% 0!important}
+.art-weapons{background-position:0 50%!important}
+.art-characters{background-position:50% 50%!important}
+.art-environments{background-position:100% 50%!important}
+.art-props{background-position:0 100%!important}
